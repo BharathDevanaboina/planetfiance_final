@@ -1,3 +1,32 @@
+
+Hi, regarding the Google Analytics integration, I logged into the Google Analytics dashboard, but I'm unable to see the website usage and user interaction data.
+
+The expectation is to track all possible user interactions across the website, including:
+
+- Page views and most frequently visited pages.
+- Button and CTA clicks across all pages.
+- Scroll depth and user engagement.
+- Time spent on each page.
+- Form submissions and drop-offs.
+- Navigation patterns and user journeys.
+- Brochure downloads and external link clicks.
+- Traffic sources and visitor information.
+- Mock exam registrations, attempts and completions.
+- Conversion tracking across all relevant flows.
+
+Could you please review the existing codebase and confirm whether Google Analytics (GA4) has been integrated correctly and whether the necessary event tracking has been implemented across the entire website?
+
+Please also verify whether the correct Measurement ID is configured and whether events are being captured and reflected in the Google Analytics dashboard using Realtime and DebugView.
+
+The objective is to have comprehensive visibility into website performance, user behaviour and engagement, rather than just basic page-view tracking.
+
+If any tracking is missing or incorrectly configured, please identify the gaps and implement the necessary changes while ensuring that no sensitive personal information is sent to Google Analytics.
+
+
+
+
+
+
 # College Website Backend
 
 The backend API for the college website, built with **Python 3.12 + FastAPI** and **PostgreSQL**.
